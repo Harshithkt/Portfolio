@@ -22,7 +22,7 @@ export const portfolioData = {
       "B.Tech (Hons.) in Computer Science Engineering at RV University, Bengaluru (Sep 2024 – Sep 2028), majoring in AI & Machine Learning, minoring in Digital Experience Design (UI/UX).",
       "CGPA 9.27/10.0; Merit Scholarship recipient, ranked top 14 of 550+ students.",
       "Chair of the IEEE RVU Communications Society, leading technical workshops, hackathons, and student engagement.",
-      "Currently a Research & Development Intern with the IEEE Bangalore Section."
+      "Previously an AI/ML Intern at AiKart and an R&D Intern with the IEEE Bangalore Section."
     ],
     // icon: one of "vision" | "agents" | "fullstack" | "research"
     focus: [
@@ -73,33 +73,24 @@ export const portfolioData = {
   experience: [
     {
   role: "AI/ML Intern",
-
   company: "AiKart, Remote",
-
-  date: "Aug 2026 – Present",
-
+  date: "Aug 2026 – Dec 2026",
   bullets: [
-
-    "Building scalable AI agent systems using Python, LangChain, and LLM APIs, developing autonomous workflows for GitHub pull-request review, dependency risk analysis, and real-time voice interaction.",
-
-    "Developed an autonomous PR Review Agent using Claude, LangChain, GitHub REST/GraphQL APIs, Docker, and GitHub Actions to analyze code changes, detect issues, post inline comments, and automate pull-request reviews with idempotent re-review support.",
-
-    "Built DepRiskGuard, an AI-powered dependency intelligence platform using FastAPI, React, npm, GitHub, and OSV signals with deterministic risk scoring, bounded LLM reasoning, repository health analysis, and verified package replacement recommendations.",
-
-    "Engineered a fully local voice conversational layer using Whisper Large V3 Turbo, MLX, Kokoro-82M, WebSockets, and adaptive VAD, implementing endpointing, barge-in, hallucination filtering, echo-loop prevention, and sentence-level TTS streaming with 663ms end-to-end latency."
-
+    "Built 3 Python AI services with LangChain, FastAPI and LLM APIs: an automated pull-request reviewer, a dependency-risk platform (DepRiskGuard) and a real-time voice layer.",
+    "PR Review Agent: 6 GitHub REST/GraphQL tools and a 6-iteration agent cap, with review rules enforced in code rather than prompts; GitHub Actions runs it on every PR open and update in a non-root Docker sandbox with a 20-minute timeout.",
+    "DepRiskGuard: forecasts 6-month dependency risk from 9 signals across npm, GitHub and OSV.dev on a deterministic 0–100 rubric with 4 weighted pillars; the LLM can adjust a score by at most ±15 points.",
+    "Voice layer: 663 ms from end of speech to first audio (speech-to-text in 370–450 ms, first audio in 210–350 ms), with 300 ms pre-roll, 700 ms silence hangover and barge-in after 160 ms of speech."
   ]
-
 },
     {
       role: "Research & Development Intern",
       company: "IEEE Bangalore Section, Bengaluru",
       date: "Apr 2026 – Sept 2026",
       bullets: [
-        "Researching the robustness of YOLOv8 and Faster R-CNN for assistive currency recognition under real-world visual degradations.",
-        "Conducted literature review on object detection, robustness benchmarking, model calibration, and currency recognition systems.",
-        "Designed a corruption benchmarking framework and safety-focused evaluation metrics, including Deployment Readiness Score (DRS).",
-        "Built training and evaluation pipelines using TensorFlow, Detectron2, YOLOv8, and Weights & Biases."
+        "Studied the robustness of YOLOv8 detectors for assistive Indian currency recognition under real-world visual degradations, in a 3-member team.",
+        "Built a 7-denomination dataset of 3,488 images (2,445 train, 523 validation, 520 test) and 20 corrupted test sets (4 corruption types × 5 severity levels).",
+        "YOLOv8 nano reached 98.6% mAP@50 and medium 98.2%; measured calibration error (ECE 0.112 vs 0.075) and latency (66.8 ms vs 108.6 ms) for each.",
+        "Designed the Deployment Readiness Score (40% accuracy, 35% calibration, 25% speed): nano scored 0.872 against 0.831 for medium, with 3.2M vs 25.9M parameters."
       ]
     },
 
